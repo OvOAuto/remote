@@ -7,5 +7,19 @@
 			"name": "gi",
 			"task": "yjwz"
 		}
-	]
+	],
+	"maintenance": {
+		"enabled": false,
+		"timezone": "Asia/Hong_Kong",
+		"games": {
+			"zzz": {
+				"checked_at": null,
+				"skip_dates": []
+			},
+			"gi": {
+				"checked_at": null,
+				"skip_dates": []
+			}
+		}
+	}
 }
