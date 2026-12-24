@@ -9,15 +9,15 @@
 		}
 	],
 	"maintenance": {
-		"enabled": false,
+		"enabled": true,
 		"timezone": "Asia/Hong_Kong",
 		"games": {
 			"zzz": {
-				"checked_at": null,
+				"checked_at": "2026-12-24T10:33:41+08:00",
 				"skip_dates": []
 			},
 			"gi": {
-				"checked_at": null,
+				"checked_at": "2026-12-24T10:33:41+08:00",
 				"skip_dates": []
 			}
 		}
