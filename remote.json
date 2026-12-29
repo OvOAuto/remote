@@ -1,25 +1,25 @@
 {
-	"tasks": [
-		{
-			"name": "zzz"
-		},
-		{
-			"name": "gi",
-			"task": "yjwz"
-		}
-	],
-	"maintenance": {
-		"enabled": true,
-		"timezone": "Asia/Hong_Kong",
-		"games": {
-			"zzz": {
-				"checked_at": "2026-12-29T20:31:40+08:00",
-				"skip_dates": []
-			},
-			"gi": {
-				"checked_at": "2026-12-29T20:31:40+08:00",
-				"skip_dates": []
-			}
-		}
-	}
+  "tasks": [
+    {
+      "name": "zzz"
+    },
+    {
+      "name": "gi",
+      "task": "yjwz"
+    }
+  ],
+  "maintenance": {
+    "enabled": true,
+    "timezone": "Asia/Hong_Kong",
+    "games": {
+      "zzz": {
+        "checked_at": "2026-12-30T05:14:53+08:00",
+        "skip_dates": []
+      },
+      "gi": {
+        "checked_at": "2026-12-29T20:31:40+08:00",
+        "skip_dates": []
+      }
+    }
+  }
 }
