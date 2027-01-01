@@ -13,11 +13,11 @@
     "timezone": "Asia/Hong_Kong",
     "games": {
       "zzz": {
-        "checked_at": "2026-12-31T20:29:30+08:00",
+        "checked_at": "2027-01-01T20:31:54+08:00",
         "skip_dates": []
       },
       "gi": {
-        "checked_at": "2027-01-01T05:12:29+08:00",
+        "checked_at": "2027-01-01T20:31:54+08:00",
         "skip_dates": []
       }
     }
